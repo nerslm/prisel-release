@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.37]
+
+### Fixed
+
+- An Antigravity chat opened again keeps the model and thinking level chosen for it in Prisel. Antigravity forgets them when it loads a chat again, so every reopened chat went back to its defaults (Gemini 4 Neon, high) and had to be set again. Prisel now keeps them for each chat. Modes are not kept: a reopened chat starts at Antigravity's default mode.
+
 ## [0.10.36]
 
 ### Fixed
