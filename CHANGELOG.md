@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.39]
+
+### Fixed
+
+- A chat's title that cannot be renamed (an Antigravity chat's) stays on one line in the chat's header, cut short with an ellipsis, as other titles do. A long one used to wrap and make the header taller, which on a phone took room from the conversation. The whole title shows on hover.
+
 ## [0.10.38]
 
 ### Fixed
