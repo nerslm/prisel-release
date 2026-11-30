@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.38]
+
+### Fixed
+
+- An Antigravity chat opened again also keeps its mode, full access included, as a Claude Code chat does. It used to start at Antigravity's default mode. A mode Antigravity moved to itself during a turn (planning, say) is kept too.
+
 ## [0.10.37]
 
 ### Fixed
