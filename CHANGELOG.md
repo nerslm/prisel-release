@@ -4,6 +4,19 @@
 
 Changes in each Prisel release.
 
+## [0.10.40]
+
+### Added
+
+- Antigravity chats take messages while the agent works: one sent then goes to the agent, which takes it up at its next step, and nothing stops for it. It shows in the conversation where the agent took it up. It used to wait for the turn's end.
+- Antigravity chats list the commands their agent runs in the background and the subagents it starts in the tasks panel, as Claude Code and Codex chats do: a command with its output, a subagent with its own conversation (its thinking, tool calls and results) and what it reported. A subagent that is done shows in the chat with its report.
+- An Antigravity chat shows where Antigravity compacted it, with the summary it wrote, as it happens and in a chat opened again.
+
+### Fixed
+
+- Stopping an Antigravity chat stops the model only: the commands its agent runs in the background and its subagents go on until they are done, and the chat shows as working until then. Stopping used to end them too, and their work was lost. While only they run, stopping again ends everything.
+- An Antigravity chat's context usage is shown against the limit Antigravity compacts at for the model (512K tokens for Gemini 4 Carbon, for instance), not the model's full window of 1M, which made a chat look far from compacting when it was close.
+
 ## [0.10.39]
 
 ### Fixed
