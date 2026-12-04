@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.41]
+
+### Fixed
+
+- `/btw` works in an Antigravity chat whose agent started a subagent. It used to fail with "forking is not supported for conversations that have invoked subagents": Prisel forked the chat at its latest answer, which Antigravity refuses for such a chat. It now starts the side question on the chat as Antigravity's own `/btw` does.
+
 ## [0.10.40]
 
 ### Added

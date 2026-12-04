@@ -4,6 +4,12 @@
 
 Prisel 每个版本的变化。
 
+## [0.10.41]
+
+### 修复
+
+- 在 agent 启动过子代理的 Antigravity 会话里也能用 `/btw` 了。以前会报 "forking is not supported for conversations that have invoked subagents"：Prisel 是从会话最近的回答处分叉，而 Antigravity 不允许分叉这样的会话。现在照 Antigravity 自己的 `/btw` 的做法，直接在会话上发起旁问。
+
 ## [0.10.40]
 
 ### 新增
