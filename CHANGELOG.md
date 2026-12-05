@@ -4,6 +4,15 @@
 
 Changes in each Prisel release.
 
+## [0.10.42]
+
+### Fixed
+
+- Antigravity chats show their background commands and subagents in the tasks panel, their compactions, and their context against Antigravity's own limit in the installed Prisel too. Since 0.10.40 the host stopped following an Antigravity chat's state as soon as it started to: under the runtime the installed Prisel runs on, the request closes once sent, which the host took for the end. It then opened the stream again and again without closing the old one, which in a long chat made the host's memory climb.
+- A long Antigravity chat (thousands of steps) is followed as well: the host now asks Antigravity only for the chat's latest steps. Asked for all of them, Antigravity took longer to send them than it waits for a slow reader, and gave up on the host every time.
+- A message sent into a running Antigravity chat can be edited again until the agent takes it up: Edit on the queued messages takes it back from Antigravity and puts it in the message box, as Antigravity's own interface does. Messages sent into the turn could not be taken back at all since 0.10.40.
+- `/btw` in a long Antigravity chat reads only the chat's latest steps, not all of them, so it starts at once.
+
 ## [0.10.41]
 
 ### Fixed
