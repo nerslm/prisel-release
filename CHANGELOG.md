@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.43]
+
+### Fixed
+
+- A message sent into a running Antigravity chat leaves the queue as soon as the agent takes it up, and shows before the agent's answer to it. While a command the agent had sent to the background ran on, the message stayed queued until the command finished, minutes after the agent had answered it, and then showed after the answer.
+
 ## [0.10.42]
 
 ### Fixed
