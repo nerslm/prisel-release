@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.44]
+
+### Fixed
+
+- Switching back to a running chat or reconnecting restores the original start time and cumulative output token count across all four backends. Tool calls and steering keep the same totals. The web and terminal clients mark estimates with ≈ until the backend reports usage.
+
 ## [0.10.43]
 
 ### Fixed
