@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.45]
+
+### Fixed
+
+- In the web terminal, Ctrl+V pastes text and Ctrl+C copies and clears a selection. Without a selection, Ctrl+C still interrupts. Right-click copies a selection or pastes in a shell. The terminal asks before pasting line breaks when the program has not enabled bracketed paste.
+
 ## [0.10.44]
 
 ### Fixed
