@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.54]
+
+### Changed
+
+- Right-hand chat bubbles, including Team requests and replies, now show up to five wrapped lines by default. Expand them to read the full text. The current assistant's replies stay open.
+
 ## [0.10.53]
 
 ### Changed
