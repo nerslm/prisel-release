@@ -4,6 +4,17 @@
 
 Changes in each Prisel release.
 
+## [0.10.52]
+
+### Added
+
+- Open local files and preview images from assistant Markdown in web and mobile chats. Codex also shows image results from tools and loads referenced pictures on demand.
+- Tasks lists Codex background commands alongside subagents. Open a command to see its directory, elapsed time and reported output, or stop that command alone.
+
+### Fixed
+
+- Web and mobile clients can start a new chat as soon as its settings arrive. Live chats appear while saved sessions load. The sidebar requests short previews and searches longer first messages on the host, so loading the workspace no longer downloads entire handoff records.
+
 ## [0.10.51]
 
 ### Fixed
