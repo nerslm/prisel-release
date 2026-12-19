@@ -4,6 +4,20 @@
 
 Changes in each Prisel release.
 
+## [0.10.47]
+
+### Breaking Changes
+
+- Team uses one tool, `prisel_team`, replacing `prisel_team_members` and `prisel_team_chat`. Messages now return asynchronously by default. Pass `wait: true` to wait for an answer.
+
+### Added
+
+- Check login and remaining quota with `list` or in Tasks. Confirmed sign-out and exhausted applicable limits block Team dispatch. Members can stop peers and permanently delete any other idle member's history, including user-created chats. Tasks also offers manual stop, delete and unlink controls.
+
+### Fixed
+
+- Team activity refreshes without opening the member. Newer activity notifications take precedence over late session list responses.
+
 ## [0.10.46]
 
 ### Added
