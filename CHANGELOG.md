@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.49]
+
+### Added
+
+- Open Team topology from Tasks to see who is talking, how long a member has been waiting and which peers just replied. Select a member to open its chat or a connection to browse the two members’ requests and replies. The host saves new exchanges locally and loads their text one page at a time.
+
 ## [0.10.48]
 
 ### Changed
