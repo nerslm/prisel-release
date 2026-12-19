@@ -4,6 +4,17 @@
 
 Changes in each Prisel release.
 
+## [0.10.46]
+
+### Added
+
+- Start a Team in New Chat to collaborate across Prisel, Claude Code, Codex and Antigravity. Switch between full member chats in Tasks, keep one sidebar entry and let members exchange requests and replies within that Team.
+- Team defaults to Full access, allowing members to run commands and edit files without approval. You can choose a more restrictive mode for each member. Ordinary chat defaults are unchanged.
+
+### Fixed
+
+- During connection, the host now sends its feature list before broadcasting plugin and Team changes.
+
 ## [0.10.45]
 
 ### Fixed
