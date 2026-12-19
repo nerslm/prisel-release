@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.50]
+
+### Fixed
+
+- Team handoffs, member creation and messages now reach the backend even when the plan quota reads zero. The backend can accept requests using available credits. Tasks and the Team tool still show quota and reset times.
+
 ## [0.10.49]
 
 ### Added
