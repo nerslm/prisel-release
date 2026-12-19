@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.48]
+
+### Changed
+
+- Tasks now follows Team activity through host notifications without polling every five seconds. The panel checks current activity when opened, after reconnecting and when the page returns to the foreground.
+
 ## [0.10.47]
 
 ### Breaking Changes
