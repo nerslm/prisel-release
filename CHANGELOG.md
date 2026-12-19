@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.53]
+
+### Changed
+
+- Team members can keep sending requests and adding peers without waiting for a user message after every 16 requests.
+
 ## [0.10.52]
 
 ### Added
