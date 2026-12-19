@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.51]
+
+### Fixed
+
+- Prisel authenticates local requests and state streams with Antigravity CLI 1.6.1. Team no longer mistakes a local CSRF error for a signed-out account and blocks messages to Antigravity.
+
 ## [0.10.50]
 
 ### Fixed
