@@ -4,6 +4,16 @@
 
 Changes in each Prisel release.
 
+## [0.10.55]
+
+### Breaking Changes
+
+- Team messages are one-way. Remove `wait` from `prisel_team` calls and send reports explicitly to the sender. Ordinary answers stay in the member's chat. `list` now returns just the roster. Specify `backend: "all"` for a backend overview or a backend ID for its models and quota details.
+
+### Changed
+
+- Multiple peers can message a working Team member and exchange updates in both directions. The topology shows individual deliveries and preserves older exchanges. Team tool guidance covers organizing work, independent checks and reporting findings.
+
 ## [0.10.54]
 
 ### Changed
