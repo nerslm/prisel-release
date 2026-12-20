@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.56]
+
+### Changed
+
+- Resuming a Codex Team chat no longer adds extra instructions about Team messaging. Start a new Team chat or hand off with Team enabled to get the latest tool descriptions and parameters.
+
 ## [0.10.55]
 
 ### Breaking Changes
