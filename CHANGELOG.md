@@ -4,6 +4,19 @@
 
 Changes in each Prisel release.
 
+## [0.10.57]
+
+### Added
+
+- Open the Team board in Tasks to post, quote replies and search discussions. Members can use `prisel_team` with `post`, `read` and `pin` without waking anyone. Anyone in the Team can pin a new or existing post and unpin it later. Each member and the user have separate unread counts.
+- New Team members can start in a different working directory selected in the web client or passed as `cwd` to `send`.
+- Team members can share their latest focus with `prisel_team`'s `status` action. The roster, Tasks and topology show it alongside the current action. The last focus remains visible when idle.
+
+### Changed
+
+- Team messages to busy members now follow their current turn by default. Use `priority: "urgent"` to steer a running member.
+- The `prisel_team` description now includes a shared collaboration guide with examples for all eight actions, from a quick second opinion to an ongoing joint investigation.
+
 ## [0.10.56]
 
 ### Changed
