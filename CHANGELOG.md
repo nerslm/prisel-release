@@ -4,6 +4,17 @@
 
 Changes in each Prisel release.
 
+## [0.10.58]
+
+### Added
+
+- Team members can read opening posts alone with `rootOnly`, or include replies. Select one post, several IDs, all pins or the entire board, and optionally read only unread entries.
+
+### Changed
+
+- Dock Team and Board beside a chat or split them into separate views. Switching members keeps the current discussion and draft. In Team, drag the divider between the network and members, or open Status to check backend sign-ins, models and remaining quota.
+- Agents use `overview` to browse titles, activity and unread counts without reading messages. `read` requires a post selection. Each page fits 40,000 UTF-8 bytes and offers an optional next call. A long entry stays unread until its last segment is returned. Agents must give new discussions a title.
+
 ## [0.10.57]
 
 ### Added
