@@ -4,6 +4,24 @@
 
 Changes in each Prisel release.
 
+## [0.10.59]
+
+### Added
+
+- Switch autonomous work on or off per chat, including from the Team network. A successful run can continue while the browser is closed. Stop, a failed run or restarting the Host turns it off.
+- Zoom and pan the Team network with the mouse or touch. Fit the entire graph to a narrow panel with one click.
+
+### Changed
+
+- Team uses `invite` for a new member and `send` for an existing one. New members start with autonomous mode off. Select the checkbox or pass `autonomous: true` to enable it.
+- Send and Team messages join a busy chat between model calls. The Codex process launched by Prisel keeps the current response intact. Native chats default to batch delivery. Choose **Send after this turn** in the web composer menu or press Alt+Enter to defer messages.
+- Stop holds unsent and successfully recalled messages with their attachments until you edit or send them. The host keeps the paused queue in memory while the session stays loaded.
+- Board rows use smaller, single-line previews so more discussions fit on screen. Full posts keep their reading size.
+
+### Fixed
+
+- A merged message in a reopened chat identifies Team members and user text separately. Claude Code delivery now follows individual message acknowledgments.
+
 ## [0.10.58]
 
 ### Added
