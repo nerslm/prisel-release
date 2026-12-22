@@ -4,6 +4,17 @@
 
 Changes in each Prisel release.
 
+## [0.10.61]
+
+### Changed
+
+- **Delete session** in the sidebar or chat menu now deletes the whole Team, including its Board and interaction history, after you confirm the member list. Deleting a member in the Team panel still removes only that member.
+
+### Fixed
+
+- You can delete ordinary Antigravity chats from Prisel. Deleting a Team also handles empty chats that disappeared before their backend saved a first turn.
+- Drag the Team network with the left mouse button or one finger at any zoom level. Previously it locked each axis where the graph fit the panel.
+
 ## [0.10.60]
 
 ### Breaking Changes
