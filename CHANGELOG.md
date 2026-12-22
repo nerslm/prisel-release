@@ -4,6 +4,23 @@
 
 Changes in each Prisel release.
 
+## [0.10.60]
+
+### Breaking Changes
+
+- Team discussions now happen on the Board. Replace `prisel_team` direct sends with `action: "post"` and optional `mentions` on a new post or reply. Only selected members receive a reminder. Earlier exchanges remain readable.
+
+### Added
+
+- Team members can use `prisel_team` with `action: "autonomous"` to switch automatic continuation on or off for themselves or a teammate. Switching it off lets the current turn finish.
+- Ask another backend for a review or a second opinion in any chat with `prisel_subagent`. The answer comes back automatically. Follow up in the same task, watch its conversation or stop it from Tasks. Delegated chats stay out of the sidebar and Team.
+- Type `@` in the Board editor to select members to notify. Team Network links invitations, mentions and replies. Select a Board interaction to open the original post or reply.
+
+### Changed
+
+- Native Prisel chats now summarize earlier user and Team messages without replaying them after compaction. Recent file snapshots and messages sent after the checkpoint remain available.
+- Hosted chats now tell the agent which Prisel backend it is using and how sessions relate to each other. Cross-backend subagents also receive a separate description of their role and how their answers return to the caller.
+
 ## [0.10.59]
 
 ### Added
