@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.63]
+
+### Fixed
+
+- Native chats now retry “Request blocked.” when the provider gives only the generic `invalid_request_error` code. A specific rejection or non-retryable HTTP status still stops the request.
+
 ## [0.10.62]
 
 ### Changed
