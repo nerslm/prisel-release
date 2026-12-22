@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.62]
+
+### Changed
+
+- Native Prisel chats now retry unfamiliar model errors, including a bare “Request blocked.”, using your existing retry settings. Prisel keeps provider error codes and HTTP status when available. Explicit policy refusals, authentication errors, exhausted credit and invalid requests stop immediately.
+
 ## [0.10.61]
 
 ### Changed
