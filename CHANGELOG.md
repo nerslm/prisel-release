@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.64]
+
+### Changed
+
+- On phones, tap the message field in New Chat or an existing chat to use the system keyboard. The terminal keeps its own keyboard. On iPhone Duo, the side button switches chat keyboards on both the cover and the wide inner display.
+
 ## [0.10.63]
 
 ### Fixed
