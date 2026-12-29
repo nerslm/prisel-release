@@ -4,6 +4,14 @@
 
 Changes in each Prisel release.
 
+## [0.10.65]
+
+### Changed
+
+- The iOS app hides the Previous, Next and Done bar above the system keyboard to leave more room for the conversation.
+- Native Prisel subagents retain their conversations across restarts. Review them or follow up by name or task ID. Deleting the parent also removes its private native and cross-backend subagents.
+- `list_agents` lists running agents and counts finished ones. Request history or search by name, ID or task summary for details. The Tasks panel keeps the five most recently finished tasks visible and pages back through earlier ones.
+
 ## [0.10.64]
 
 ### Changed
