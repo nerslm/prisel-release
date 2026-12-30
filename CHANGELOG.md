@@ -4,6 +4,13 @@
 
 Changes in each Prisel release.
 
+## [0.10.67]
+
+### Fixed
+
+- Native Prisel sessions using OpenAI Codex upload one large full request at a time, giving interactive requests priority over waiting subagents. Small requests and incremental updates can still run in parallel. After a temporary disconnect, the next request tries WebSocket again.
+- Resuming multiple forks of a large native session reuses one in-memory history index and reads active messages by file offset. A branch can recover its model when its last assistant reply predates compaction.
+
 ## [0.10.66]
 
 ### Added
