@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.68]
+
+### Fixed
+
+- Stopping a native Prisel run saves queued subagent messages and results in the parent conversation. New reports still wake the parent, and editing queued drafts leaves agent messages intact.
+
 ## [0.10.67]
 
 ### Fixed
