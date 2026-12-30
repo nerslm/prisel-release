@@ -4,6 +4,16 @@
 
 Changes in each Prisel release.
 
+## [0.10.66]
+
+### Added
+
+- Native Prisel sessions now use incremental uploads by default for OpenAI and Azure OpenAI Responses, Claude Message Threads and Gemini Interactions. These providers can retain conversation history. Set `serverSideHistory` to `[]` in global settings to disable this or list specific providers. If a previous ID expires, Prisel resends the full context once. If the provider rejects storage, the branch uses ordinary requests.
+
+### Fixed
+
+- Native Prisel sessions using OpenAI Codex keep a separate WebSocket for each fork while sharing prompt cache affinity. Parallel subagents can send incremental updates without disrupting one another. Following a temporary HTTP fallback, the next request after five minutes tries WebSocket again.
+
 ## [0.10.65]
 
 ### Changed

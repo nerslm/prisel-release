@@ -4,6 +4,16 @@
 
 Prisel 每个版本的变化。
 
+## [0.10.66]
+
+### 新增
+
+- Prisel 原生会话默认在 OpenAI 和 Azure OpenAI 的 Responses 接口、Claude Message Threads 和 Gemini Interactions 上使用增量传输。这些接口可在服务端保存会话历史。全局设置 `serverSideHistory` 可指定允许的提供商，设为 `[]` 则关闭。续接 ID 失效时，Prisel 会用完整上下文重试一次。若服务端明确拒绝保存历史，当前分支改用普通全量请求。
+
+### 修复
+
+- Prisel 原生会话使用 OpenAI Codex 时，每个 fork 子代理独立维护 WebSocket 连接，沿用主会话的提示词缓存标识。并行运行时各分支可独立发送增量，互不影响。连接异常切换到 HTTP 后，五分钟后的下一次请求会重新尝试 WebSocket。
+
 ## [0.10.65]
 
 ### 变更
