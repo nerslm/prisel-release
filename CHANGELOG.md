@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.70]
+
+### Fixed
+
+- Native Prisel sessions using OpenAI Responses, including Codex, now save the sources and excerpts returned by hosted web search. The model can read them after reconnecting or reopening a chat, even with search disabled.
+
 ## [0.10.69]
 
 ### Fixed
