@@ -4,6 +4,12 @@
 
 Changes in each Prisel release.
 
+## [0.10.69]
+
+### Fixed
+
+- Native Prisel sessions using Codex or stored OpenAI and Azure Responses can continue incrementally after a hosted web search. A difference in JSON field order could make the next request upload the entire conversation, including images, again.
+
 ## [0.10.68]
 
 ### Fixed
