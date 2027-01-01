@@ -4,6 +4,13 @@
 
 Changes in each Prisel release.
 
+## [0.10.71]
+
+### Changed
+
+- Native Fork and Explore subagents can delegate like General agents. Children inherit the caller's tool restrictions, and Explore keeps its descendants read-only. Each result returns automatically to the immediate caller.
+- Native Prisel sessions keep cumulative lists of files read and modified in local metadata. Compaction and branch summaries omit those lists from model context and handoffs, including when reopening older sessions.
+
 ## [0.10.70]
 
 ### Fixed
